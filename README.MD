@@ -1,7 +1,6 @@
 # Personal Information 
-
-RAHUL JALUTHRIA 
-24BCY70054
+Mehakpreet kaur
+24bcy70046
 
 #  Ticket Booking System with Redis
 
